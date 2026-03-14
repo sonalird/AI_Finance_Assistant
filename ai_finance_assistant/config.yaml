@@ -1,0 +1,4 @@
+# Configuration for AI Finance Assistant
+chroma_db_path: "./data/chroma_db"
+streamlit_port: 8501
+

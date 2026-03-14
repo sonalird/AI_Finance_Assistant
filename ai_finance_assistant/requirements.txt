@@ -1,0 +1,7 @@
+langgraph
+openai
+chromadb
+streamlit
+pydantic
+pytest
+yfinance
