@@ -1,3 +1,10 @@
+#Required keys
+NEWSAPI_KEY= your_news_api_key
+NYTIMES_KEY= your_nytimes_api_key
+ALPHAVANTAGE_KEY= your_alphavantage_api_key
+FMP_KEY= your_fmp_api_key
+OPENAI_API_KEY= your_api_key
+
 🏗️ Architecture Overview
 AI Finance Assistant is a modular, multi-agent financial advisory system built with Python, Streamlit, and LangGraph. The architecture is designed for extensibility, safety, and real-time interaction.
 
